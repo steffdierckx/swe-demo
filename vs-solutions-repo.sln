@@ -1,0 +1,49 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.0.31903.59
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "swe-deom-api", "apps\swe-demo-api\swe-deom-api\swe-deom-api.csproj", "{B6439390-59F8-4741-95CF-F1A38E445634}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "SweDemoBackend.Application", "libs\SweDemoBackend\SweDemoBackend.Application\SweDemoBackend.Application.csproj", "{C4C042BD-44E8-4B72-87C1-8C13C65BDEE0}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "SweDemoBackend.Contracts", "libs\SweDemoBackend\SweDemoBackend.Contracts\SweDemoBackend.Contracts.csproj", "{708F6308-4EE7-4DC9-906B-C2456C20E234}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "SweDemoBackend.Domain", "libs\SweDemoBackend\SweDemoBackend.Domain\SweDemoBackend.Domain.csproj", "{58ECEC54-8E21-4B83-8EEE-27EBBD1F43D8}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "SweDemoBackend.Infrastructure", "libs\SweDemoBackend\SweDemoBackend.Infrastructure\SweDemoBackend.Infrastructure.csproj", "{7D44F372-810E-4D1F-B7AF-811F742C0155}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{B6439390-59F8-4741-95CF-F1A38E445634}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{B6439390-59F8-4741-95CF-F1A38E445634}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{B6439390-59F8-4741-95CF-F1A38E445634}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{B6439390-59F8-4741-95CF-F1A38E445634}.Release|Any CPU.Build.0 = Release|Any CPU
+		{C4C042BD-44E8-4B72-87C1-8C13C65BDEE0}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{C4C042BD-44E8-4B72-87C1-8C13C65BDEE0}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{C4C042BD-44E8-4B72-87C1-8C13C65BDEE0}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{C4C042BD-44E8-4B72-87C1-8C13C65BDEE0}.Release|Any CPU.Build.0 = Release|Any CPU
+		{708F6308-4EE7-4DC9-906B-C2456C20E234}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{708F6308-4EE7-4DC9-906B-C2456C20E234}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{708F6308-4EE7-4DC9-906B-C2456C20E234}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{708F6308-4EE7-4DC9-906B-C2456C20E234}.Release|Any CPU.Build.0 = Release|Any CPU
+		{58ECEC54-8E21-4B83-8EEE-27EBBD1F43D8}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{58ECEC54-8E21-4B83-8EEE-27EBBD1F43D8}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{58ECEC54-8E21-4B83-8EEE-27EBBD1F43D8}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{58ECEC54-8E21-4B83-8EEE-27EBBD1F43D8}.Release|Any CPU.Build.0 = Release|Any CPU
+		{7D44F372-810E-4D1F-B7AF-811F742C0155}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{7D44F372-810E-4D1F-B7AF-811F742C0155}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{7D44F372-810E-4D1F-B7AF-811F742C0155}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{7D44F372-810E-4D1F-B7AF-811F742C0155}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {1FB543F4-28DC-4306-820E-E0E89D918A36}
+	EndGlobalSection
+EndGlobal
